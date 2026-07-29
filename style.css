@@ -64,6 +64,7 @@ body {
   color: #515076;
 }
 
+
 .product_purpose{
   font-weight: 400;
   font-size: 12px;
@@ -72,6 +73,7 @@ body {
   color: #A5A3B9;
 }
 
+
 .card_background{
   background-color: #F7F7FA;
   padding: 20px;
@@ -79,6 +81,7 @@ body {
   width: 500px;
   border-radius: 10px;
 }
+
 
 .card_color {
   color: #515076;
