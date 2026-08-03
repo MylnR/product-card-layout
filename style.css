@@ -1,11 +1,36 @@
+@font-face {
+  font-family: 'Montserrat';
+  src: url('fonts/static/Montserrat-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('fonts/static/Montserrat-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 13px;
 }
 
 
 .title{
   font-size: 70px;
+  padding-top: 67px;
+  padding-bottom: 99px;
   font-weight: 400;
   line-height: 78px;
   margin: 0;
@@ -14,26 +39,25 @@ body {
 }
 
 
-.product{
+.products{
   list-style: none;
   padding: 0;
   margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+  justify-content: center;
 }
 
 
-.card_name, .card_price
+.card_name
 {
   font-weight: 700;
   font-style: bold;
   font-size: 20px;
   letter-spacing: 0%;
   color: #515076;
-}
-.card_name{
   line-height: 27px;
-}
-.card_price{
-  line-height: 24px;
 }
 
 
@@ -46,18 +70,29 @@ body {
 }
 
 
-.card_composition{
+.price {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 43px;
+  font-style: normal;
+  font-size: 20px;
+  letter-spacing: 0%;
+  color: #515076;
+}
+
+
+.card_composition {
   font-weight: 400;
-  font-style: regular;
   font-size: 13px;
   line-height: 18px;
   letter-spacing: 0%;
+  padding-left: 16px;
 }
 
 
 .fact_price{
-  font-weight: 700;
-  font-style: bold;
+  font-weight: 400;
+  font-style: regular;
   font-size: 20px;
   line-height: 24px;
   letter-spacing: 0%;
@@ -71,6 +106,7 @@ body {
   line-height: 24px;
   letter-spacing: 0%;
   color: #A5A3B9;
+  text-transform: uppercase;
 }
 
 
@@ -78,11 +114,26 @@ body {
   background-color: #F7F7FA;
   padding: 20px;
   margin-bottom: 20px;
-  width: 500px;
+  width: 340px;
+  height: 573px;
+  top: 408px;
+  left: 85px;
   border-radius: 10px;
 }
 
 
 .card_color {
   color: #515076;
+}
+
+
+body {
+  background-image: url("images/background.png");
+  background-repeat: no-repeat;
+  background-position: left clamp(20px, 5vw, 80px) top;
+  background-size: clamp(500px, 75vw, 1000px) auto;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  margin: 0;
+  background-color: #fff;
 }
